@@ -1,0 +1,8 @@
+streamlit
+langchain-openai
+langchain-qdrant
+langchain-tools
+langgraph
+langchain-core
+dotenv
+qdrant-client
